@@ -1,0 +1,8 @@
+ingredient,unit,in_stock,required_with_buffer,order_qty,est_cost,urgency
+chicken,kg,13.6,23.57,10.0,2200.0,ORDER NOW
+basmati_rice,kg,5.7,12.91,10.5,1260.0,ORDER NOW
+butter,kg,1.4,1.6,1.0,520.0,ORDER NOW
+onion,kg,10.4,18.12,12.0,420.0,ORDER NOW
+milk,litre,12.2,18.47,6.5,364.0,ORDER NOW
+tea_leaves,kg,0.3,0.56,0.5,225.0,ORDER NOW
+sugar,kg,1.2,2.2,1.5,68.0,ORDER NOW

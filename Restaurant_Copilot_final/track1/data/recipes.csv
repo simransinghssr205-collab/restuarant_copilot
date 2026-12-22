@@ -1,0 +1,24 @@
+dish,ingredient,qty_per_portion
+Chicken Biryani,basmati_rice,0.15
+Chicken Biryani,chicken,0.25
+Chicken Biryani,onion,0.08
+Chicken Biryani,cooking_oil,0.03
+Chicken Biryani,curd,0.05
+Masala Chai,tea_leaves,0.004
+Masala Chai,milk,0.12
+Masala Chai,sugar,0.01
+Onion Pakoda,onion,0.1
+Onion Pakoda,gram_flour,0.05
+Onion Pakoda,cooking_oil,0.06
+Tomato Soup,tomato,0.2
+Tomato Soup,butter,0.01
+Tomato Soup,cream,0.02
+Ice Cream,ice_cream_mix,0.12
+Cold Drink,cold_drink_bottle,1.0
+Sweet Lassi,curd,0.2
+Sweet Lassi,sugar,0.02
+Paneer Butter Masala,paneer,0.12
+Paneer Butter Masala,tomato,0.15
+Paneer Butter Masala,butter,0.02
+Paneer Butter Masala,cream,0.03
+Paneer Butter Masala,onion,0.05

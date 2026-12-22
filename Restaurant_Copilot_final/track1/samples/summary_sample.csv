@@ -1,0 +1,9 @@
+dish,predicted_total,baseline_total,normal_weather_total,pct_change_vs_normal,weather_impact_pct,peak_hour
+Onion Pakoda,73.7,55.7,55.0,32.3,34.1,17
+Masala Chai,133.9,103.0,94.5,30.0,41.7,17
+Chicken Biryani,82.0,86.0,72.7,-4.7,12.8,20
+Tomato Soup,43.4,46.3,36.0,-6.3,20.7,19
+Paneer Butter Masala,50.9,55.0,47.9,-7.4,6.2,20
+Sweet Lassi,38.0,44.4,44.4,-14.3,-14.5,13
+Cold Drink,53.4,63.7,65.6,-16.1,-18.7,13
+Ice Cream,44.2,54.0,56.5,-18.1,-21.7,14
